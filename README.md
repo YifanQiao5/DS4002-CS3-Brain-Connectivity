@@ -19,14 +19,15 @@ DS4002-CS3-Brain-Connectivity/
 │   ├── SHA256SUMS.txt         checksums to confirm the files are intact
 │   └── timeseries/            60 files, one per person (time points x 200 brain regions)
 ├── Scripts/
+│   ├── README.md              run order
 │   ├── utils.py               shared paths, settings and the metric function
 │   ├── 01_build_fc_features.py      checks the data and builds connectivity features (provided)
 │   ├── 02_explore_data.py           cohort tables and exploratory figures (provided)
 │   └── 03_starter_classification.py modeling and evaluation: YOUR WORK (TODOs inside)
 ├── Supplemental_Materials/
 │   ├── README.md              what each reading is and why it is here
-│   ├── (blog explainer PDF)   resting-state fMRI for beginners
-│   └── (research article PDF) Abraham et al. 2017, autism prediction across sites
+│   ├── Wikipedia_Resting_state_fMRI_explainer.pdf   background explainer
+│   └── Abraham_2017_ABIDE_multisite_prediction.pdf  research article: autism prediction across sites
 ├── requirements.txt           Python packages
 ├── run_all.sh                 runs scripts 01 to 03 in order
 └── LICENSE.md                 MIT license for the code (data keep their own license)
@@ -78,3 +79,5 @@ Python 3 with `numpy`, `pandas`, `scipy`, `scikit-learn` and `matplotlib` (see `
 [6] J. D. Power, K. A. Barnes, A. Z. Snyder, B. L. Schlaggar, and S. E. Petersen, "Spurious but systematic correlations in functional connectivity MRI networks arise from subject motion," *NeuroImage*, vol. 59, no. 3, pp. 2142–2154, 2012, doi: 10.1016/j.neuroimage.2011.10.018.
 
 [7] F. Pedregosa *et al.*, "Scikit-learn: Machine learning in Python," *Journal of Machine Learning Research*, vol. 12, pp. 2825–2830, 2011.
+
+[8] Wikipedia contributors, "Resting state fMRI," *Wikipedia, The Free Encyclopedia*. [Online]. Available: https://en.wikipedia.org/wiki/Resting_state_fMRI
